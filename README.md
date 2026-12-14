@@ -20,7 +20,7 @@ A collection of hands-on projects exploring generative AI and LLM application de
 
 | # | Project | Description | Status |
 |---|---------|-------------|--------|
-| 1 | `project-name-1` | One-line summary of what it does | 🚧 In progress |
+| 1 | `qna-chatbot` | Q&A chatbot built with LangChain and Google Gemini | 🚧 In progress |
 | 2 | `project-name-2` | One-line summary of what it does | 📝 Planned |
 | 3 | `project-name-3` | One-line summary of what it does | 📝 Planned |
 
