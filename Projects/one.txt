@@ -1,4 +1,3 @@
-
 # ✅ AskBuddy: Improved Version
 
 This document explains how the first version of the Q&A chatbot was improved, step by step, and why each change was made.
