@@ -111,9 +111,3 @@ python main.py
 Suggestions and feedback are welcome. Feel free to open an issue or submit a pull request.
 
 ---
-
-## 📬 Contact
-
-**Sayed Murtuza**
-GitHub: [@your-username](https://github.com/your-username)
-LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
