@@ -192,12 +192,6 @@ User input ──► Streamlit chat_input
 
 ---
 
-## 📄 License
-
-This project is open source. Add your preferred license here (e.g. MIT).
-
----
-
 ## 🙌 Acknowledgements
 
 - [Groq](https://groq.com/) for fast inference
