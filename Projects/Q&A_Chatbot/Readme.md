@@ -2,6 +2,9 @@
 
 A conversational Q&A chatbot built with **Streamlit**, powered by an open-source LLM running on **Groq**. The agent can answer questions directly or use **Google Search (via Serper)** when it needs fresh information. Conversation context is remembered across turns using LangGraph's in-memory checkpointer.
 
+<img width="1920" height="973" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/20690e70-6311-491a-a0bb-79b53b8121a8" />
+
+
 ---
 
 ## ✨ Features
@@ -25,6 +28,48 @@ A conversational Q&A chatbot built with **Streamlit**, powered by an open-source
 | [Groq](https://groq.com/) (`langchain-groq`) | LLM provider |
 | [Serper](https://serper.dev/) | Google Search API |
 | python-dotenv | Loads API keys from a `.env` file |
+
+---
+
+## 🏗️ Architecture
+
+![Q&A Chatbot architecture diagram](assets/architecture.png)
+
+The diagram is split into three layers, from left to right:
+
+### 1. User experience
+- **User**: asks questions in natural language.
+- **Streamlit chat interface**: renders the conversation and passes each message to the agent. Replies are streamed back and displayed here.
+
+### 2. Conversation & orchestration
+- **Conversational agent (LangChain + LangGraph)**: the core of the app. For every message it decides whether to answer directly or to call the web search tool first.
+- **In-memory checkpointer (`MemorySaver`)**: the agent reads from and writes to it on every turn, so follow-up questions such as *"And who scored the most goals?"* keep their context.
+
+### 3. Model & search services
+- **Groq**: runs the open-source LLM (`openai/gpt-oss-120b`). The agent sends the conversation to Groq for **inference** and receives the generated tokens.
+- **Serper (Google Search tool)**: called only **when needed**, for example when the question requires fresh information.
+- **Google Search**: Serper queries Google and returns the search results to the agent, which uses them to build the final answer.
+
+### Request flow in short
+1. The user types a message in the Streamlit chat box.
+2. The agent loads previous context from the checkpointer.
+3. The agent sends the conversation to Groq and either gets an answer directly or decides to call Serper.
+4. If Serper is called, the search results go back to the agent and then to Groq to write the final answer.
+5. The answer is streamed to the Streamlit UI and the checkpointer is updated.
+
+---
+
+## 🖼️ Demo Screenshot
+
+![Streamlit chat running on localhost:8501](assets/demo.png)
+
+The screenshot shows the app running locally at `http://localhost:8501` with a two-turn conversation:
+
+1. **First question:** *"Who won the most recent FIFA World Cup"*. The agent replies that the latest completed men's tournament is Qatar 2022, won by Argentina on penalties against France, and also mentions the 2023 Women's World Cup (won by Spain).
+2. **Follow-up question:** *"And who scored the most goals"*. The question never mentions the World Cup, but the agent still understands it, because the conversation context is kept in the `MemorySaver` checkpointer. It answers that Kylian Mbappé was the top scorer at Qatar 2022 with 8 goals.
+3. **Chat input:** the box at the bottom is ready for the next message while the previous replies stay on screen, thanks to `st.session_state.history`.
+
+> **Note:** the second answer in the screenshot contains raw search snippets mixed into the text. This is the "tool output in the stream" limitation described in [Known Limitations](#️-known-limitations--improvement-ideas). The page title also shows the typo "qroke and stramlit" mentioned there.
 
 ---
 
@@ -115,7 +160,7 @@ Replace `app.py` with whatever your file is named. The app opens at `http://loca
    - Chunks are accumulated and written live into an `st.empty()` placeholder.
    - The final answer is appended to history.
 
-### Flow Diagram
+### Flow Diagram (text version)
 
 ```text
 User input ──► Streamlit chat_input
@@ -137,6 +182,9 @@ User input ──► Streamlit chat_input
 ```text
 .
 ├── app.py          # Main Streamlit application
+├── assets/
+│   ├── architecture.png   # Architecture diagram
+│   └── demo.png           # App screenshot
 ├── .env            # API keys (not committed)
 ├── requirements.txt
 └── README.md
