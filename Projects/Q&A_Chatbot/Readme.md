@@ -62,7 +62,8 @@ The diagram is split into three layers, from left to right:
 
 ## 🖼️ Demo Screenshot
 
-![Streamlit chat running on localhost:8501](assets/demo.png)
+<img width="1920" height="973" alt="Screenshot (40)" src="https://github.com/user-attachments/assets/82ba73bd-f03d-4e05-b219-4b5fa9632a31" />
+
 
 The screenshot shows the app running locally at `http://localhost:8501` with a two-turn conversation:
 
