@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+dotenv
+langchain-mistralai
+langchain-groq
+streamlit
+langchain-community
+langgraphs
