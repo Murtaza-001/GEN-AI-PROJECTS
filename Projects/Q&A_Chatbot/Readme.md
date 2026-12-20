@@ -33,7 +33,7 @@ A conversational Q&A chatbot built with **Streamlit**, powered by an open-source
 
 ## 🏗️ Architecture
 
-![Uploading Q&A Chatbot Architecture.png…]()
+<img width="1250" height="713" alt="Q A Chatbot Architecture" src="https://github.com/user-attachments/assets/37a53805-566d-4711-ad94-860a5bde83ff" />
 
 
 The diagram is split into three layers, from left to right:
