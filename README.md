@@ -104,10 +104,5 @@ python main.py
 3. **RAG:** embeddings, vector search, document Q&A
 4. **Agents:** tool use, multi-step workflows
 
----
-
-## 🤝 Contributing
-
-Suggestions and feedback are welcome. Feel free to open an issue or submit a pull request.
 
 ---
