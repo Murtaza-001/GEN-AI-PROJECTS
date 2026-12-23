@@ -3,7 +3,7 @@
 A chat-based task manager built with **Streamlit**, powered by an open-source LLM running on **Groq**. Describe what you want in plain English and the agent writes the SQL, runs it on a **SQLite** database and shows the result. Conversation context is kept using LangGraph's in-memory checkpointer.
 
 <!-- Add a screenshot at assets/demo.png -->
-![Task Bot screenshot](assets/demo.png)
+<img width="1912" height="980" alt="Screenshot (46)" src="https://github.com/user-attachments/assets/00b1d6ca-adba-48f6-b639-bcdd2c648b0c" />
 
 ---
 
