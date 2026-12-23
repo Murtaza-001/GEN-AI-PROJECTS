@@ -20,8 +20,8 @@ A collection of hands-on projects exploring generative AI and LLM application de
 
 | # | Project | Description | Status |
 |---|---------|-------------|--------|
-| 1 | `qna-chatbot` | Q&A chatbot built with LangChain and Google Gemini | completed |
-| 2 | `project-name-2` | One-line summary of what it does | 📝 Planned |
+| 1 | `Q&A-chatbot` | Q&A chatbot built with LangChain and Google Gemini | Completed |
+| 2 | `SQL-AI-Agent` | An AI agent that manages tasks by converting natural language into SQL queries. | 📝 Completed |
 | 3 | `project-name-3` | One-line summary of what it does | 📝 Planned |
 
 *(Update this table as you add projects.)*
