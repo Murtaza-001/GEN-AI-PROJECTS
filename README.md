@@ -22,7 +22,7 @@ A collection of hands-on projects exploring generative AI and LLM application de
 |---|---------|-------------|--------|
 | 1 | `Q&A-chatbot` | Q&A chatbot built with LangChain and Google Gemini | Completed |
 | 2 | `SQL-AI-Agent` | An AI agent that manages tasks by converting natural language into SQL queries. | Completed |
-| 3 | `project-name-3` | One-line summary of what it does | 📝 Planned |
+| 3 | `RAG PDF Q&A System` | A Streamlit and LangChain app that answers questions from uploaded PDFs using agentic RAG with ChromaDB vector search. | 📝 Planned |
 
 *(Update this table as you add projects.)*
 
