@@ -196,18 +196,6 @@ User input ──► Streamlit chat_input
 
 ---
 
-## ⚠️ Known Limitations & Improvement Ideas
-
-- **New database on first run**: the table is created after `SQLDatabase` reads the table list, so restart the app once, or call `SQLDatabase.from_uri(...)` again after creating the table.
-- **Single shared thread**: all users share `thread_id = "1"`. Generate one per session with `uuid`.
-- **In-memory only**: chat memory is lost on restart. Tasks remain in SQLite.
-- **Unrestricted SQL**: the agent can delete data or drop tables. Add guardrails before sharing the app.
-- **Unused variable**: `memory = InMemorySaver()` can be removed.
-- **Typos**: the header reads "Manage yout Tasks"; `promt` should be `prompt`.
-- **Dependency**: `langchain-community` is being discontinued, so plan to migrate.
-
----
-
 ## 🛠️ Troubleshooting
 
 | Problem | Fix |
