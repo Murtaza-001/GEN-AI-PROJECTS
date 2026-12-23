@@ -41,8 +41,8 @@ A collection of hands-on projects exploring generative AI and LLM application de
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/<your-repo>.git
-cd <your-repo>
+git clone https://github.com/Murtaza-001/GEN-AI-PROJECTS.git
+cd Projects
 ```
 
 ### 2. Create a virtual environment
